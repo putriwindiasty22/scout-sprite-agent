@@ -30,6 +30,14 @@ export function embed(text) {
     for (const c of tok) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); }
     v[Math.abs(h) % DIM] += 1;
   }
+  if (v.every((x) => x === 0)) {
+    // Text with no [a-z0-9] tokens (empty snippet, symbols only): fall back to
+    // hashing raw characters so the vector is never all-zero — Pinecone
+    // rejects zero dense vectors and fails the whole upsert batch.
+    const raw = String(text) || 'scout';
+    for (let i = 0; i < raw.length; i++) v[(raw.charCodeAt(i) * (i + 7)) % DIM] += 1;
+    if (v.every((x) => x === 0)) v[0] = 1;
+  }
   const n = Math.hypot(...v) || 1;
   return v.map((x) => x / n);
 }
@@ -101,17 +109,18 @@ export function createPineconeStore() {
     async upsert(items) {
       if (MODE === 'live') {
         const base = await connectionBase('pinecone');
+        const vecs = items
+          .map((it) => ({
+            id: it.id,
+            values: embed(it.text),
+            metadata: { topic: it.topic, title: it.title, url: it.url, text: it.text, ts: it.ts },
+          }))
+          .filter((v) => v.values.some((x) => x !== 0)); // never send a zero vector
+        if (!vecs.length) return { upsertedCount: 0 };
         const res = await fetch(`${base}/indexes/${INDEX}/vectors/upsert`, {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({
-            namespace: NAMESPACE,
-            vectors: items.map((it) => ({
-              id: it.id,
-              values: embed(it.text),
-              metadata: { topic: it.topic, title: it.title, url: it.url, text: it.text, ts: it.ts },
-            })),
-          }),
+          body: JSON.stringify({ namespace: NAMESPACE, vectors: vecs }),
         });
         if (!res.ok) throw new Error(`Pinecone upsert failed: ${res.status} ${await res.text()}`);
         const out = await res.json();
