@@ -1,0 +1,74 @@
+[
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851767803-0",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Hacksgiving 2026 — fly.io/hacksgiving",
+    "url": "https://fly.io/hacksgiving",
+    "text": "Hacksgiving 2026 — fly.io/hacksgiving — Fly.io Hacksgiving runs 23–29 November 2026: build a personal agent on a Sprite using at least one Sprites connector. Submissions close before midnight PST Sunday 29 November.",
+    "ts": "2026-11-28T07:42:47.803Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851767803-1",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites — persistent Linux computers",
+    "url": "https://docs.fly.io/sprites/",
+    "text": "Sprites — persistent Linux computers — Sprites are persistent, hardware-isolated Linux computers. They pause when idle and wake automatically on the next request, and each one gets a public URL on port 8080.",
+    "ts": "2026-11-28T07:42:47.803Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851767803-2",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites connectors — zero keys on the box",
+    "url": "https://docs.fly.io/sprites/concepts/connectors/",
+    "text": "Sprites connectors — zero keys on the box — Sprites connectors let an agent call providers through a gateway without any API key on the box: the gateway identifies the Sprite and attaches the stored credential. Apify and Pinecone are first-party connectors.",
+    "ts": "2026-11-28T07:42:47.803Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851844896-0",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Hacksgiving 2026 — fly.io/hacksgiving",
+    "url": "https://fly.io/hacksgiving",
+    "text": "Hacksgiving 2026 — fly.io/hacksgiving — Fly.io Hacksgiving runs 23–29 November 2026: build a personal agent on a Sprite using at least one Sprites connector. Submissions close before midnight PST Sunday 29 November.",
+    "ts": "2026-11-28T07:44:04.896Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851844896-1",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites — persistent Linux computers",
+    "url": "https://docs.fly.io/sprites/",
+    "text": "Sprites — persistent Linux computers — Sprites are persistent, hardware-isolated Linux computers. They pause when idle and wake automatically on the next request, and each one gets a public URL on port 8080.",
+    "ts": "2026-11-28T07:44:04.896Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851844896-2",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites connectors — zero keys on the box",
+    "url": "https://docs.fly.io/sprites/concepts/connectors/",
+    "text": "Sprites connectors — zero keys on the box — Sprites connectors let an agent call providers through a gateway without any API key on the box: the gateway identifies the Sprite and attaches the stored credential. Apify and Pinecone are first-party connectors.",
+    "ts": "2026-11-28T07:44:04.896Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851927698-0",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Hacksgiving 2026 — fly.io/hacksgiving",
+    "url": "https://fly.io/hacksgiving",
+    "text": "Hacksgiving 2026 — fly.io/hacksgiving — Fly.io Hacksgiving runs 23–29 November 2026: build a personal agent on a Sprite using at least one Sprites connector. Submissions close before midnight PST Sunday 29 November.",
+    "ts": "2026-11-28T07:45:27.698Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851927698-1",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites — persistent Linux computers",
+    "url": "https://docs.fly.io/sprites/",
+    "text": "Sprites — persistent Linux computers — Sprites are persistent, hardware-isolated Linux computers. They pause when idle and wake automatically on the next request, and each one gets a public URL on port 8080.",
+    "ts": "2026-11-28T07:45:27.698Z"
+  },
+  {
+    "id": "Fly.io Hacksgiving 2026-1795851927698-2",
+    "topic": "Fly.io Hacksgiving 2026",
+    "title": "Sprites connectors — zero keys on the box",
+    "url": "https://docs.fly.io/sprites/concepts/connectors/",
+    "text": "Sprites connectors — zero keys on the box — Sprites connectors let an agent call providers through a gateway without any API key on the box: the gateway identifies the Sprite and attaches the stored credential. Apify and Pinecone are first-party connectors.",
+    "ts": "2026-11-28T07:45:27.698Z"
+  }
+]

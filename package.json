@@ -1,0 +1,1 @@
+{"description":"Scout — personal research agent that lives on a Fly.io Sprite. Apify + Pinecone via Sprites connectors; CONNECTOR_MODE=live|mock.","engines":{"node":">=18"},"license":"MIT","name":"scout","scripts":{"start":"node server.js","test":"node test-smoke.mjs"},"type":"module","version":"0.1.0"}

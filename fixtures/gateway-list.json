@@ -1,0 +1,1 @@
+{"connected":[{"connection_id":"conn_apify_demo","gateway_base_url":"https://api.sprites.dev/v1/gateway/apify/conn_apify_demo","provider":"apify","status":"connected"},{"connection_id":"conn_pinecone_demo","gateway_base_url":"https://api.sprites.dev/v1/gateway/pinecone/conn_pinecone_demo","provider":"pinecone","status":"connected"}],"not_connected":[]}
