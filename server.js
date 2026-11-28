@@ -51,8 +51,8 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(200, { 'content-type': 'text/html' }); res.end(home());
     } else if (req.method === 'GET' && url.pathname === '/connected') {
       const list = await listConnections();
-      const rows = (list.connected || []).map((c) =>
-        `<li>✅ ${esc(c.provider)} — connection ${esc(c.connection_id)} — ${esc(c.gateway_base_url || '')}</li>`).join('');
+      const rows = (list.connections || []).map((c) =>
+        `<li>✅ ${esc(c.provider)} — connection ${esc(c.id)} — ${esc(c.gateway_base_url || '')}</li>`).join('');
       res.writeHead(200, { 'content-type': 'text/html' });
       res.end(page('Connected', `<h2>Connectors (probed live via gateway list)</h2><ul>${rows || '<li>None connected yet.</li>'}</ul>
 <p>Mode: <b>${MODE}</b>. No Authorization header is ever sent from this box; the gateway attaches stored credentials.</p>`));
